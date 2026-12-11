@@ -1,53 +1,115 @@
-<h1 align="center">Hi, I'm Sadashiv (Shiv) 👋</h1>
-<h3 align="center">Golang Backend & DevOps Engineer | 5.5+ Years Building Scalable Systems</h3>
-
+<!-- Animated Wave Header -->
 <p align="center">
-  Backend & infrastructure specialist focused on high-concurrency Go microservices, PostgreSQL performance, and automated Linux/Docker deployments—backed by 2.5 years of Vue.js frontend engineering.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:1E293B&height=210&section=header&text=Sadashiv%20(Shiv)&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Golang%20Backend%20%26%20DevOps%20Engineer%20%7C%205.5%2B%20Years%20Experience&descAlignY=58&descSize=20" width="100%" />
+</p>
+
+<!-- Animated Typing SVG -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=780&lines=Building+High-Concurrency+Microservices+in+Go+(Golang);Architecting+ACID-Compliant+PostgreSQL+Systems;Automating+Zero-Downtime+Deployments+with+Docker+%26+Caddy;2.5+Years+Vue.js+Frontend+%2B+3%2B+Years+Backend+%26+DevOps;Accelerating+Engineering+Delivery+with+Claude+AI+%26+Codex" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- Social & Contact Badges -->
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Pune%2C%20India-FF9933?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00ADD8&style=for-the-badge" />
 </p>
 
 ---
 
-### 🛠️ Tech Stack
+### 👨‍💻 Engineering Summary
 
-**Backend & Concurrency**
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT_/_OAuth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+Software Engineer with **5.5+ years of end-to-end product engineering experience**, blending **3+ years of Golang Backend & DevOps architecture** with **2.5 years of foundational Vue.js frontend development**. 
 
-**DevOps, Cloud & Reverse Proxy**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_EC2_&_S3-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy_Proxy-1F88E5?style=for-the-badge&logo=caddy&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-**Frontend & AI-Assisted Engineering**
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
+* **Backend & Distributed Systems:** Specialized in designing modular REST APIs and microservices in **Go (`gorilla/mux`)**, handling concurrent workloads with goroutines/channels, and enforcing strict **JWT/OAuth2** authentication.
+* **Database Engineering:** Deep expertise in **PostgreSQL** schema modeling, composite indexing, query execution plan optimization, and **ACID transaction** integrity for multi-tenant SaaS platforms.
+* **DevOps & Infrastructure:** Experienced in provisioning isolated production servers on **AWS EC2 & DigitalOcean**, routing multi-service traffic via **Caddy Reverse Proxy**, securing edges with **Cloudflare**, and building self-hosted CI/CD pipelines using **Gitea, Forgejo Runners, and Drone CI**.
+* **AI-Augmented Engineering:** Integrate **Claude AI** and **OpenAI Codex** into daily workflows using structured prompt engineering to scaffold clean boilerplate, generate edge-case tests, and ship features reliably ahead of deadlines.
 
 ---
 
-### 🏗️ Key Production Systems & Architecture
+### 🛠️ Technical Arsenal
 
-* **Multi-Tenant SaaS Platform (140+ Distributors):** Architected Go REST APIs and PostgreSQL schemas supporting multi-tier admin/dealer portals, QuickBooks Online invoicing, Twilio SMS alerts, and automated S3 database backups.
-* **4-Service Microservices CRM:** Decomposed business operations into 4 independent Go services routed via Caddy reverse proxy on AWS EC2 with zero-downtime binary deployments.
-* **Self-Hosted CI/CD & Infrastructure:** Built automated build-and-deploy pipelines using Gitea, Forgejo Runners, and Drone CI alongside isolated PostgreSQL database servers.
-
-<details>
-<summary><b>📋 Click to expand full 5.5+ Year Engineering Experience</b></summary>
-<br>
-
-* **Golang Backend & DevOps Engineer (3+ Years):** Designed Gorilla Mux microservices, optimized PostgreSQL indexing/ACID transactions, integrated third-party payment/notification APIs, and managed Linux production hosts.
-* **Frontend Developer — Vue.js (2.5 Years):** Built responsive SPAs, state management flows, and complex REST API integrations before transitioning full-time to backend systems.
-* **AI-Driven Delivery:** Leverage structured prompting with Claude AI and OpenAI Codex to accelerate boilerplate generation, unit testing, and delivery velocity.
-
-</details>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">⚙️ Backend & Concurrency</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Go_(Golang)-00ADD8?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gorilla_Mux-007d9c?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/RESTful_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Microservices-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+        <img src="https://img.shields.io/badge/Goroutines_&_Channels-00ADD8?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/JWT_/_OAuth2-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+        <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">🗄️ Databases & Third-Party APIs</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Query_Optimization-336791?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/ACID_Transactions-2F5E8E?style=flat-square&logo=databricks&logoColor=white" />
+        <img src="https://img.shields.io/badge/QuickBooks_API-2CA01C?style=flat-square&logo=intuit&logoColor=white" />
+        <img src="https://img.shields.io/badge/Twilio_SMS-F22F46?style=flat-square&logo=twilio&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gmail_SMTP-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">☁️ Cloud, DevOps & CI/CD</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS_EC2_&_S3-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
+        <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" />
+        <img src="https://img.shields.io/badge/Caddy_Proxy-1F88E5?style=flat-square&logo=caddy&logoColor=white" />
+        <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+        <img src="https://img.shields.io/badge/Linux_Admin-FCC624?style=flat-square&logo=linux&logoColor=black" />
+        <img src="https://img.shields.io/badge/Gitea_&_Forgejo-609926?style=flat-square&logo=gitea&logoColor=white" />
+        <img src="https://img.shields.io/badge/Drone_CI-212121?style=flat-square&logo=drone&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">🎨 Frontend & AI Tools</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript_(ES6+)-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/HTML5_&_CSS3-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/Prompt_Engineering-10A37F?style=flat-square&logo=openai&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📊 GitHub Activity
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
+### 🏗️ Production Architecture Blueprint (Live Diagram)
+
+GitHub natively renders interactive **Mermaid.js** diagrams—this showcases your real-world microservices and infrastructure design right on your profile:
+
+```mermaid
+graph LR
+    Client[Web & Mobile Clients] --> CF[Cloudflare DNS & Proxy]
+    CF --> Caddy[Caddy Reverse Proxy / SSL]
+    
+    subgraph AWS EC2 / Linux Host
+        Caddy --> Auth[Auth Microservice :8001]
+        Caddy --> Core[Core CRM/SaaS API :8002]
+        Caddy --> Mobile[Field Mobile API :8003]
+        Caddy --> Notify[Integrations Worker :8004]
+    end
+    
+    Auth & Core & Mobile --> DB[(Dedicated PostgreSQL Server)]
+    DB -->|Automated Cron Dump| S3[(AWS S3 Backups)]
+    Notify --> QB[QuickBooks Online]
+    Notify --> Twilio[Twilio SMS & Gmail SMTP]
