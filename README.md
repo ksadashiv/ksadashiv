@@ -112,3 +112,22 @@ graph LR
     DB -->|Automated Cron Dump| S3[(AWS S3 Backups)]
     Notify --> QB[QuickBooks Online]
     Notify --> Twilio[Twilio SMS & Gmail SMTP]
+
+```mermaid
+graph TD
+    Caller([Incoming Caller]) --> Twilio[Twilio Voice Webhook]
+    Twilio -->|Transcribed Speech| GoAPI[Go Backend Service]
+    
+    GoAPI -->|Query Text| OpenAIEmb[OpenAI Embeddings API]
+    OpenAIEmb -->|Vector| PGVector[(PostgreSQL pgvector)]
+    PGVector --> Match{High Confidence Match?}
+    
+    Match -->|Yes| LLM[OpenAI Response Generator]
+    LLM --> ElevenLabs[ElevenLabs Voice TTS]
+    ElevenLabs -->|Audio Stream| Twilio
+    
+    Match -->|No - Fallback| Escalate{Staff Available?}
+    Escalate -->|Yes| Transfer[Twilio Transfer to Staff]
+    Escalate -->|No| Ticket[Auto-Create CRM Ticket]
+    
+    GoAPI -.->|Persist Logs & Metadata| DB[(PostgreSQL Call History)]
