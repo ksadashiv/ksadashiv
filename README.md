@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:1E293B&height=210&section=header&text=Sadashiv%20(Shiv)&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Golang%20Backend%20%26%20DevOps%20Engineer%20%7C%205.5%2B%20Years%20Experience&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:1E293B&height=210&section=header&text=Sadashiv%20Kadam%20(Shiv)&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Golang%20Backend%20%26%20DevOps%20Engineer%20%7C%205.5%2B%20Years%20Experience&descAlignY=58&descSize=19" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
@@ -12,23 +12,26 @@
 
 <!-- Social & Contact Badges -->
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/sadashiv-kadam-609426187" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:ksadashiv864@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Pune%2C%20India-FF9933?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00ADD8&style=for-the-badge" />
+  <a href="tel:+917972570309">
+    <img src="https://img.shields.io/badge/%2B91--7972570309-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Pune%2C%20India-FF9933?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=ksadashiv&label=Profile%20Views&color=00ADD8&style=for-the-badge" />
 </p>
 
 ---
 
 ### 👨‍💻 Engineering Summary
 
-Software Engineer with **5.5+ years of end-to-end product engineering experience**, blending **3+ years of Golang Backend & DevOps architecture** with **2.5 years of foundational Vue.js frontend development**. 
+Software Engineer with **5.5+ years of end-to-end product engineering experience**, blending **3+ years of Golang Backend & DevOps architecture** with **2.5 years of foundational Vue.js frontend development**.
 
-* **Backend & Distributed Systems:** Specialized in designing modular REST APIs and microservices in **Go (`gorilla/mux`)**, handling concurrent workloads with goroutines/channels, and enforcing strict **JWT/OAuth2** authentication.
+* **Backend & Distributed Systems:** Specialized in designing modular REST APIs and microservices in **Go (`gorilla/mux`)**, handling concurrent workloads with goroutines, channels, and `context.Context`, and enforcing strict **JWT/OAuth2** authentication.
 * **Database Engineering:** Deep expertise in **PostgreSQL** schema modeling, composite indexing, query execution plan optimization, and **ACID transaction** integrity for multi-tenant SaaS platforms.
 * **DevOps & Infrastructure:** Experienced in provisioning isolated production servers on **AWS EC2 & DigitalOcean**, routing multi-service traffic via **Caddy Reverse Proxy**, securing edges with **Cloudflare**, and building self-hosted CI/CD pipelines using **Gitea, Forgejo Runners, and Drone CI**.
 * **AI-Augmented Engineering:** Integrate **Claude AI** and **OpenAI Codex** into daily workflows using structured prompt engineering to scaffold clean boilerplate, generate edge-case tests, and ship features reliably ahead of deadlines.
@@ -93,9 +96,7 @@ Software Engineer with **5.5+ years of end-to-end product engineering experience
 
 ---
 
-### 🏗️ Production Architecture Blueprint (Live Diagram)
-
-GitHub natively renders interactive **Mermaid.js** diagrams—this showcases your real-world microservices and infrastructure design right on your profile:
+### 🏗️ Production Architecture Blueprint
 
 ```mermaid
 graph LR
