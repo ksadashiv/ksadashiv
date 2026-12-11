@@ -73,7 +73,7 @@ Backend and DevOps Engineer with **nearly 6 years of experience** (5 years 10 mo
 </p>
 </details>
 
-<details>
+<details open>
 <summary><b>🤖 AI, Telephony, Third-Party APIs, Frontend & Multi-Stack</b></summary>
 <br>
 <p align="center">
@@ -89,7 +89,6 @@ Backend and DevOps Engineer with **nearly 6 years of experience** (5 years 10 mo
   <img src="https://img.shields.io/badge/.NET_%26_PHP_Maintenance-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 </p>
 </details>
-
 ---
 
 ### 🏗️ Cloud, CI/CD and Database Architecture
