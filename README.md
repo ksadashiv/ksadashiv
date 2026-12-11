@@ -24,8 +24,6 @@
   <img src="https://komarev.com/ghpvc/?username=ksadashiv&label=Profile%20Views&color=00ADD8&style=for-the-badge" />
 </p>
 
----
-
 ### 👨‍💻 Professional Summary
 
 Backend and DevOps Engineer with **nearly 6 years of experience** (5 years 10 months at **Zizbey Consultancy Pvt Ltd, Pune**) designing scalable web applications, RESTful microservices, AI-integrated systems, and automated CI/CD pipelines for **5+ end-to-end SaaS and CRM platforms** for US clients.
