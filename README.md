@@ -1,13 +1,11 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:1E293B&height=210&section=header&text=Sadashiv%20Kadam%20%28Shiv%29&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Golang%20Backend%20%26%20DevOps%20Engineer%20%7C%205.5%2B%20Years%20Experience&descAlignY=58&descSize=19" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:1E293B&height=210&section=header&text=Sadashiv%20Kadam%20%28Shiv%29&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Golang%20Backend%20and%20DevOps%20Engineer%20%7C%205.5%2B%20Years%20Experience&descAlignY=58&descSize=19" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=780&lines=Building+High-Concurrency+Microservices+in+Go+(Golang);Architecting+ACID-Compliant+PostgreSQL+Systems;Automating+Zero-Downtime+Deployments+with+Docker+%26+Caddy;2.5+Years+Vue.js+Frontend+%2B+3%2B+Years+Backend+%26+DevOps;Accelerating+Engineering+Delivery+with+Claude+AI+%26+Codex" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=780&lines=Building+High-Concurrency+Microservices+in+Go;Architecting+ACID-Compliant+PostgreSQL+Systems;Automating+Deployments+with+Docker+and+Caddy;2.5+Years+Vue.js+Frontend+%2B+3%2B+Years+Backend+and+DevOps;Accelerating+Delivery+with+Claude+AI+and+Codex" alt="Typing SVG" />
 </p>
 
 <!-- Social & Contact Badges -->
