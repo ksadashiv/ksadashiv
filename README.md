@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:0F172A&height=215&section=header&text=Sadashiv%20Kadam%20%28Shiv%29&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Golang%20Developer%20and%20DevOps%20Engineer%20%7C%20Immediate%20Joiner%20%7C%20Nearly%206%20Years%20Exp&descAlignY=58&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:0F172A&height=215&section=header&text=Sadashiv%20Kadam%20%28Shiv%29&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Golang%20Developer&descAlignY=58&descSize=22" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
