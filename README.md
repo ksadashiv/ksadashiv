@@ -29,10 +29,10 @@
 
 Software Engineer with **5.5+ years of end-to-end product engineering experience**, blending **3+ years of Golang Backend & DevOps architecture** with **2.5 years of foundational Vue.js frontend development**.
 
-* **Backend & Distributed Systems:** Specialized in designing modular REST APIs and microservices in **Go (`gorilla/mux`)**, handling concurrent workloads with goroutines, channels, and `context.Context`, and enforcing strict **JWT/OAuth2** authentication.
-* **Database Engineering:** Deep expertise in **PostgreSQL** schema modeling, composite indexing, query execution plan optimization, and **ACID transaction** integrity for multi-tenant SaaS platforms.
-* **DevOps & Infrastructure:** Experienced in provisioning isolated production servers on **AWS EC2 & DigitalOcean**, routing multi-service traffic via **Caddy Reverse Proxy**, securing edges with **Cloudflare**, and building self-hosted CI/CD pipelines using **Gitea, Forgejo Runners, and Drone CI**.
-* **AI-Augmented Engineering:** Integrate **Claude AI** and **OpenAI Codex** into daily workflows using structured prompt engineering to scaffold clean boilerplate, generate edge-case tests, and ship features reliably ahead of deadlines.
+- **Backend & Distributed Systems:** Specialized in designing modular REST APIs and microservices in **Go (`gorilla/mux`)**, handling concurrent workloads with goroutines, channels, and `context.Context`, and enforcing strict **JWT/OAuth2** authentication.
+- **Database Engineering:** Deep expertise in **PostgreSQL** schema modeling, composite indexing, query execution plan optimization, and **ACID transaction** integrity for multi-tenant SaaS platforms.
+- **DevOps & Infrastructure:** Experienced in provisioning isolated production servers on **AWS EC2 & DigitalOcean**, routing multi-service traffic via **Caddy Reverse Proxy**, securing edges with **Cloudflare**, and building self-hosted CI/CD pipelines using **Gitea, Forgejo Runners, and Drone CI**.
+- **AI-Augmented Engineering:** Integrate **Claude AI** and **OpenAI Codex** into daily workflows using structured prompt engineering to scaffold clean boilerplate, generate edge-case tests, and ship features reliably ahead of deadlines.
 
 ---
 
@@ -112,22 +112,3 @@ graph LR
     DB -->|Automated Cron Dump| S3[(AWS S3 Backups)]
     Notify --> QB[QuickBooks Online]
     Notify --> Twilio[Twilio SMS & Gmail SMTP]
-
-```mermaid
-graph TD
-    Caller([Incoming Caller]) --> Twilio[Twilio Voice Webhook]
-    Twilio -->|Transcribed Speech| GoAPI[Go Backend Service]
-    
-    GoAPI -->|Query Text| OpenAIEmb[OpenAI Embeddings API]
-    OpenAIEmb -->|Vector| PGVector[(PostgreSQL pgvector)]
-    PGVector --> Match{High Confidence Match?}
-    
-    Match -->|Yes| LLM[OpenAI Response Generator]
-    LLM --> ElevenLabs[ElevenLabs Voice TTS]
-    ElevenLabs -->|Audio Stream| Twilio
-    
-    Match -->|No - Fallback| Escalate{Staff Available?}
-    Escalate -->|Yes| Transfer[Twilio Transfer to Staff]
-    Escalate -->|No| Ticket[Auto-Create CRM Ticket]
-    
-    GoAPI -.->|Persist Logs & Metadata| DB[(PostgreSQL Call History)]
